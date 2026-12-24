@@ -62,8 +62,8 @@ The project with the most commits authored by me in the past 30 days. This card 
 
 <!-- active-project:start -->
 <div align="center">
-<a href="https://github.com/arvazeann/eisenhower-matrix-c">
-  <img src="https://raw.githubusercontent.com/arvazeann/arvazeann/output/active-project.svg" width="100%" alt="Most active public project in the last 30 days: eisenhower-matrix-c" />
+<a href="https://github.com/arvazeann/Cinema-Flow">
+  <img src="https://raw.githubusercontent.com/arvazeann/arvazeann/output/active-project.svg" width="100%" alt="Most active public project in the last 30 days: Cinema-Flow" />
 </a>
 </div>
 <!-- active-project:end -->
